@@ -8,6 +8,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "prefer_related_applications": false,
+  "categories": ["education"],
   "orientation": "portrait",
   "background_color": "#013D92",
   "theme_color": "#013D92",

@@ -3,8 +3,8 @@
    - الصفحة والملفات: الأولوية للإنترنت دايمًا (مفيش نسخة قديمة تتعرض مع وجود نت)
    - لو النت فاصل: تتعرض آخر نسخة اتفتحت قبل كده
    - Firebase والخطوط والمواقع الخارجية: ماتتخزّنش وماتتعدّلش */
-const CACHE = 'almaher-shell-v1';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const CACHE = 'almaher-shell-v2';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'icon-maskable-192.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
